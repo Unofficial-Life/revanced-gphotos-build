@@ -1,12 +1,17 @@
-enable-magisk-update = false   # set this to false if you do not want to receive updates for the module in magisk app
+enable-module-update = true
+parallel-jobs = 1
+compression-level = 9
+patches-source = "MorpheApp/morphe-patches"
+cli-source = "MorpheApp/morphe-cli"
 
-# add 'enabled = false' for not patching a specific app or remove it from the config
-# see https://github.com/j-hc/revanced-magisk-module/main/CONFIG.md for more detailed explanations
+# https://github.com/j-hc/revanced-magisk-module/blob/main/CONFIG.md
 
-# you can use rvmm-config-gen to generate a config
-
-[Google Photos]
+[GooglePhotos]
+app-name = "Google Photos"
+build-mode = "both"
+patches-source = "RookieEnough/De-Vanced"
+rv-brand = "DeVanced"
 version = "auto"
-apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/photos/"
-included-patches = "'com.google.android.apps.photos.nexus_preload' 'com.google.android.apps.photos.NEXUS_PRELOAD' 'com.google.android.feature.PIXEL_2021_EXPERIENCE' 'com.google.android.feature.PIXEL_2022_EXPERIENCE'"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/photos/"
+archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.apps.photos"
 arch = "both"
