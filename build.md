@@ -1,11 +1,12 @@
-GooglePhotos (arm-v7a): 7.4.0.687342855  
-GooglePhotos (arm64-v8a): 7.4.0.687342855  
+GooglePhotos (arm64-v8a): 7.92.0.977185651  
+GooglePhotos (arm-v7a): 7.92.0.977185651  
 
-Install [Microg](https://github.com/ReVanced/GmsCore/releases) for Revanced Google Photos to work  
+Install [GmsCore](https://github.com/ReVanced/GmsCore/releases/latest) for the non-root Google Photos APK  
+Use [rvmm-zygisk-mount](https://github.com/j-hc/rvmm-zygisk-mount) for additional Magisk mount handling if needed  
 
-[revanced-google-photos](https://github.com/Unofficial-Life/revanced-gphotos-build)
+[revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)
   
-CLI: j-hc/revanced-cli-4.6.0-all.jar  
-Integrations: ReVanced/revanced-integrations-1.16.0.apk  
-Patches: ReVanced/revanced-patches-4.17.0.jar  
-[Changelog](https://github.com/ReVanced/revanced-patches/releases/tag/v4.17.0)  
+Patches: RookieEnough/De-Vanced/patches-1.6.6.mpp  
+[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6)
+
+CLI: MorpheApp/morphe-cli/morphe-desktop-2.6.3-all.jar    
