@@ -9,4 +9,7 @@ Use [rvmm-zygisk-mount](https://github.com/j-hc/rvmm-zygisk-mount) for additiona
 Patches: RookieEnough/De-Vanced/patches-1.6.6.mpp  
 [Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6)
 
-CLI: MorpheApp/morphe-cli/morphe-desktop-2.6.3-all.jar    
+CLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar    
+
+Skipped:  
+Patches: RookieEnough/De-Vanced/patches-1.6.6.mpp    
