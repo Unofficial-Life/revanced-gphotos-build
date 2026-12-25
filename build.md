@@ -6,7 +6,7 @@ Use [rvmm-zygisk-mount](https://github.com/j-hc/rvmm-zygisk-mount) for additiona
 
 [revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)
   
-Patches: RookieEnough/De-Vanced/patches-1.7.0.mpp  
-[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.7.0)
+Patches: RookieEnough/De-Vanced/patches-1.8.0.mpp  
+[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.8.0)
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar    
