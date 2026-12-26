@@ -1,6 +1,6 @@
 {
-  "version": "v8.2.1.1030128190 (patches 1.8.0.mpp)",
-  "versionCode": 13,
-  "zipUrl": "https://github.com/Unofficial-Life/revanced-gphotos-build/releases/download/13/google-photos-devanced-module-v8.2.1.1030128190-arm-v7a.zip",
+  "version": "v8.2.1.1030128190 (patches 2.0.0.mpp)",
+  "versionCode": 14,
+  "zipUrl": "https://github.com/Unofficial-Life/revanced-gphotos-build/releases/download/14/google-photos-devanced-module-v8.2.1.1030128190-arm-v7a.zip",
   "changelog": "https://raw.githubusercontent.com/Unofficial-Life/revanced-gphotos-build/update/build.md"
 }
